@@ -2,7 +2,7 @@ name: Günlük İçerik Raporu
 
 on:
   schedule:
-    - cron: "41 6 * * *"   # her gün 09:41 (Türkiye saati)
+    - cron: "30 8 * * *"   # her gün 11:30 (Türkiye saati); YouTube arama kotası 11:00'de (kışın) yenilenir
   workflow_dispatch:         # elle çalıştırma butonu
 
 jobs:
